@@ -1,0 +1,15 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.2.21"
+godot = "4.6.1.stable"
+coroutines = "1.10.2"
+dadb = "1.2.10"
+
+[libraries]
+godotengine-godot = { group = "org.godotengine", name = "godot", version.ref = "godot" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+dadb = { group = "dev.mobile", name = "dadb", version.ref = "dadb" }
+
+[plugins]
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
